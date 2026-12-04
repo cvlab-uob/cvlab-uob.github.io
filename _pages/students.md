@@ -194,24 +194,6 @@ navigation_weight: 20
             </ul>
         </div>
         <div class="col-sm-6 clearfix">
-            <img src="/assets/img/team/Shijing.jpg" class="img-responsive" width="40%" style="float: left">
-            <h4><a href="/publications/">
-                <b>Shijing Wang</b>
-            </a></h4>
-            <i>
-            <b>Visiting PhD Student</b><br>
-            Beijing Jiaotong University, China<br>
-            <a href="mailto:sxw1350@student.bham.ac.uk" class="email" data-addr="KKaaqpMwICWe8TAlMLI=">Email</a><br>
-            </i>
-            <ul class="research-topics" style="overflow: hidden">
-            <li>Gaze Following</li>
-            <li>Vision-Language Models</li>
-            </ul>
-        </div>
-    </div>
-    <p></p>
-    <div class="row">
-        <div class="col-sm-6 clearfix">
             <img src="/assets/img/team/JunYeongPark.png" class="img-responsive" width="40%" style="float: left">
             <h4>
                 <b>JunYeong Park</b>
@@ -221,6 +203,9 @@ navigation_weight: 20
             Dankook University, South Korea<br>
             </i>
         </div>
+    </div>
+    <p></p>
+    <div class="row">
         <div class="col-sm-6 clearfix">
             <img src="/assets/img/team/ChanghwanChoi.png" class="img-responsive" width="40%" style="float: left">
             <h4>
@@ -231,9 +216,6 @@ navigation_weight: 20
             Dankook University, South Korea<br>
             </i>
         </div>
-    </div>
-    <p></p>
-    <div class="row">
         <div class="col-sm-6 clearfix">
             <img src="/assets/img/team/YujinLee.png" class="img-responsive" width="40%" style="float: left">
             <h4>
@@ -330,6 +312,7 @@ navigation_weight: 20
 
   <h5><strong>Visiting PhD Students</strong></h5>
   <ul>
+    <li>Shijing Wang (11/2025 - 11/2026, now Beijing Jiaotong University, China)</li>
     <li>Jeongho Lee (02/2025 - 08/2025, now Dankook University, South Korea)</li>
     <li><a href="https://sites.google.com/view/sunghochun/home" target="_blank">Sungho Chun</a> (12/2024 - 03/2025, now Kwangwoon University, South Korea)</li>
     <li>YoungChan Choi (09/2024 - 02/2025, now Dankook University, South Korea)</li>
