@@ -201,7 +201,7 @@ navigation_weight: 20
             <i>
             <b>PhD Student</b><br>
             Co-supervised with Dr. Amir Hajiyavand and Dr. Jiaqi Ye<br>
-            <a href="https://sdiaeyu6n.github.io/">Homepage</a><br>
+            <a href="https://sdiaeyu6n.github.io/">Homepage</a> | <a href="mailto:sxc1871@student.bham.ac.uk" class="email" data-addr="KKaaqpMwICWe8TAlMLI=">Email</a><br>
             </i>
             <ul class="research-topics" style="overflow: hidden">
             <li>Medical Robotics</li>
