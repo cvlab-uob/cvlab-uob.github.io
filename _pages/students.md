@@ -194,6 +194,23 @@ navigation_weight: 20
             </ul>
         </div>
         <div class="col-sm-6 clearfix">
+            <img src="/assets/img/team/SieunChoi.jpg" class="img-responsive" width="40%" style="float: left">
+            <h4><a href="https://sdiaeyu6n.github.io/">
+                <b>Sieun Choi</b>
+            </a></h4>
+            <i>
+            <b>PhD Student</b><br>
+            Co-supervised with Dr. Amir Hajiyavand and Dr. Jiaqi Ye<br>
+            <a href="https://sdiaeyu6n.github.io/">Homepage</a><br>
+            </i>
+            <ul class="research-topics" style="overflow: hidden">
+            <li>Medical Robotics</li>
+            </ul>
+        </div>
+    </div>
+    <p></p>
+    <div class="row">
+        <div class="col-sm-6 clearfix">
             <img src="/assets/img/team/JunYeongPark.png" class="img-responsive" width="40%" style="float: left">
             <h4>
                 <b>JunYeong Park</b>
@@ -203,9 +220,6 @@ navigation_weight: 20
             Dankook University, South Korea<br>
             </i>
         </div>
-    </div>
-    <p></p>
-    <div class="row">
         <div class="col-sm-6 clearfix">
             <img src="/assets/img/team/ChanghwanChoi.png" class="img-responsive" width="40%" style="float: left">
             <h4>
@@ -216,6 +230,9 @@ navigation_weight: 20
             Dankook University, South Korea<br>
             </i>
         </div>
+    </div>
+    <p></p>
+    <div class="row">
         <div class="col-sm-6 clearfix">
             <img src="/assets/img/team/YujinLee.png" class="img-responsive" width="40%" style="float: left">
             <h4>
