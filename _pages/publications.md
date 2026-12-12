@@ -18,7 +18,11 @@ Only recent publications are listed here. The full list can be found in my [Goog
 {% assign current_year = 'now' | date: "%Y" | plus: 0 %}
 {% assign years = (1900..current_year) | reverse %}
 {% for y in years %}
+  {% if y >= 2024 %}
+  {% capture year_entries %}{% bibliography -f papers -q @*[year={{y}} && supplementary!=true]* %}{% endcapture %}
+  {% else %}
   {% capture year_entries %}{% bibliography -f papers -q @*[year={{y}} && preprint!=true && supplementary!=true]* %}{% endcapture %}
+  {% endif %}
   {% if year_entries contains '<li' %}
   <h2 class="year">{{y}}</h2>
   {{ year_entries }}
