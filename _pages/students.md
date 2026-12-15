@@ -115,21 +115,6 @@ navigation_weight: 20
             <li>Director of HCVL</li>
             </ul>
         </div>
-        <div class="col-sm-6 clearfix">
-            <img src="/assets/img/team/YihuaCheng.jpg" class="img-responsive" width="40%" style="float: left">
-            <h4><a href="https://www.yihua.zone/">
-                <b>Yihua Cheng</b>
-            </a></h4>
-            <i>
-            <b>Honorary Research Fellow</b><br>
-            Assistant Professor, Beijing Institute of Technology, China<br>
-            <a href="https://www.yihua.zone/">Homepage</a><br>
-            </i>
-            <ul class="research-topics" style="overflow: hidden">
-            <li>Computer Vision and Human-Computer Interaction</li>
-            <li>Gaze Research</li>
-            </ul>
-        </div>
     </div>
     <div class="row">
         <div class="col-sm-6 clearfix">
@@ -226,29 +211,6 @@ navigation_weight: 20
     <p></p>
     <div class="row">
         <div class="col-sm-6 clearfix">
-            <img src="/assets/img/team/JunYeongPark.png" class="img-responsive" width="40%" style="float: left">
-            <h4>
-                <b>JunYeong Park</b>
-            </h4>
-            <i>
-            <b>Visiting PhD Student</b><br>
-            Dankook University, South Korea<br>
-            </i>
-        </div>
-        <div class="col-sm-6 clearfix">
-            <img src="/assets/img/team/ChanghwanChoi.png" class="img-responsive" width="40%" style="float: left">
-            <h4>
-                <b>Changhwan Choi</b>
-            </h4>
-            <i>
-            <b>Visiting PhD Student</b><br>
-            Dankook University, South Korea<br>
-            </i>
-        </div>
-    </div>
-    <p></p>
-    <div class="row">
-        <div class="col-sm-6 clearfix">
             <img src="/assets/img/team/YujinLee.png" class="img-responsive" width="40%" style="float: left">
             <h4>
                 <b>Yujin Lee</b>
@@ -256,6 +218,29 @@ navigation_weight: 20
             <i>
             <b>Research Intern</b><br>
             </i>
+        </div>
+    </div>
+</section>
+
+---
+
+<section class="team-cards">
+  <h4> <strong>Honorary Research Fellows</strong></h4>
+    <div class="row">
+        <div class="col-sm-6 clearfix">
+            <img src="/assets/img/team/YihuaCheng.jpg" class="img-responsive" width="40%" style="float: left">
+            <h4><a href="https://www.yihua.zone/">
+                <b>Yihua Cheng</b>
+            </a></h4>
+            <i>
+            <b>Honorary Research Fellow</b><br>
+            Assistant Professor, Beijing Institute of Technology, China<br>
+            <a href="https://www.yihua.zone/">Homepage</a><br>
+            </i>
+            <ul class="research-topics" style="overflow: hidden">
+            <li>Computer Vision and Human-Computer Interaction</li>
+            <li>Gaze Research</li>
+            </ul>
         </div>
     </div>
 </section>
@@ -344,6 +329,8 @@ navigation_weight: 20
 
   <h5><strong>Visiting PhD Students</strong></h5>
   <ul>
+    <li>JunYeong Park (06/2026 - 12/2026, now Dankook University, South Korea)</li>
+    <li>Changhwan Choi (06/2026 - 12/2026, now Dankook University, South Korea)</li>
     <li>Shijing Wang (11/2025 - 11/2026, now Beijing Jiaotong University, China)</li>
     <li>Jeongho Lee (02/2025 - 08/2025, now Dankook University, South Korea)</li>
     <li><a href="https://sites.google.com/view/sunghochun/home" target="_blank">Sungho Chun</a> (12/2024 - 03/2025, now Kwangwoon University, South Korea)</li>
