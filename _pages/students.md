@@ -115,6 +115,21 @@ navigation_weight: 20
             <li>Director of HCVL</li>
             </ul>
         </div>
+        <div class="col-sm-6 clearfix">
+            <img src="/assets/img/team/YihuaCheng.jpg" class="img-responsive" width="40%" style="float: left">
+            <h4><a href="https://www.yihua.zone/">
+                <b>Yihua Cheng</b>
+            </a></h4>
+            <i>
+            <b>Honorary Research Fellow</b><br>
+            Assistant Professor, Beijing Institute of Technology, China<br>
+            <a href="https://www.yihua.zone/">Homepage</a><br>
+            </i>
+            <ul class="research-topics" style="overflow: hidden">
+            <li>Computer Vision and Human-Computer Interaction</li>
+            <li>Gaze Research</li>
+            </ul>
+        </div>
     </div>
     <div class="row">
         <div class="col-sm-6 clearfix">
