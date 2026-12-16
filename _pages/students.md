@@ -271,9 +271,6 @@ navigation_weight: 20
   <h4> <strong>Current Visiting Researchers</strong></h4>
   <ul>
         <li>
-            <a href=""  target="_blank"><strong>Prof. Wonpyo Lee</strong></a>, (sabbatical visit from Chosun University, South Korea).
-        </li>
-        <li>
             <a href=""  target="_blank"><strong>Mr. ByeongMin Tae</strong></a>, (from the Korean Government).
         </li>
         <li>
@@ -347,6 +344,7 @@ navigation_weight: 20
 
   <h5><strong>Visiting Researchers & Sabbatical Visitors</strong></h5>
   <ul>
+        <li>Wonpyo Lee (03/2026 - 12/2026, now Professor, Chosun University, South Korea)</li>
         <li>Jihoon Lim (08/2025 - 08/2026, now Seoul Economics, South Korea)</li>
         <li>Hana Lee (07/2025 - 07/2026, now Ministry of the Interior and Safety, South Korea)</li>
     <li>Hopyeong Hwang (12/2024 - 11/2025, now Korea Disease Control and Prevention Agency, South Korea)</li>
