@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRAZE: Text-Free Grasp Synthesis for Unseen Objects from Human Gaze</title>
+<meta name="description" content="GRAZE generates hand-object grasp motion for unseen objects from recorded human gaze, without object names or text prompts.">
+<link rel="canonical" href="https://cvlab-uob.github.io/graze/">
+<meta name="citation_title" content="GRAZE: Text-Free Grasp Synthesis for Unseen Objects from Human Gaze">
+<meta name="citation_author" content="Lee, Jeongho">
+<meta name="citation_author" content="Kim, Boeun">
+<meta name="citation_author" content="Chang, Hyung Jin">
+<meta name="citation_author" content="Cho, Jungchan">
+<meta name="citation_author" content="Choi, Sang-Il">
+<meta name="citation_publication_date" content="2026/11/17">
+<meta name="citation_arxiv_id" content="2611.21104">
+<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2611.21104">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GRAZE: Text-Free Grasp Synthesis for Unseen Objects from Human Gaze">
+<meta property="og:description" content="GRAZE generates hand-object grasp motion for unseen objects from recorded human gaze, without object names or text prompts.">
+<meta property="og:url" content="https://cvlab-uob.github.io/graze/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "headline": "GRAZE: Text-Free Grasp Synthesis for Unseen Objects from Human Gaze",
+ "name": "GRAZE: Text-Free Grasp Synthesis for Unseen Objects from Human Gaze",
+ "abstract": "GRAZE generates hand-object grasp motion for unseen objects from recorded human gaze, without object names or text prompts. GRAZE maps gaze rays to cues on the object geometry (GeoGaze) and conditions a diffusion Transformer on those cues. The paper also introduces HOT3D-Grasp, a grasp-centred benchmark with object-disjoint folds built on HOT3D recordings.",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Jeongho Lee"
+  },
+  {
+   "@type": "Person",
+   "name": "Boeun Kim"
+  },
+  {
+   "@type": "Person",
+   "name": "Hyung Jin Chang",
+   "sameAs": "https://orcid.org/0000-0001-7495-9677"
+  },
+  {
+   "@type": "Person",
+   "name": "Jungchan Cho"
+  },
+  {
+   "@type": "Person",
+   "name": "Sang-Il Choi"
+  }
+ ],
+ "datePublished": "2026-11-17",
+ "keywords": [
+  "grasp synthesis",
+  "hand-object interaction",
+  "human gaze",
+  "diffusion model",
+  "egocentric vision"
+ ],
+ "url": "https://cvlab-uob.github.io/graze/",
+ "sameAs": [
+  "https://arxiv.org/abs/2611.21104",
+  "https://doi.org/10.48550/arXiv.2611.21104"
+ ]
+}
+</script>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;color:#1c2430;background:#fff;max-width:46rem;margin:0 auto;padding:3rem 1.25rem}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 .75rem} h2{font-size:1.2rem;margin:2.25rem 0 .5rem}
+a{color:#0b5a8a} .links a{margin-right:1.25rem} .lead{font-size:1.15rem}
+pre{background:#f3f5f8;padding:1rem;overflow-x:auto;font-size:.85rem} li{margin:.4rem 0}
+</style>
+</head>
+<body>
+<h1>GRAZE: Text-Free Grasp Synthesis for Unseen Objects from Human Gaze</h1>
+<p>Jeongho Lee, Boeun Kim, Hyung Jin Chang, Jungchan Cho, Sang-Il Choi</p>
+<p class="links"><a href="https://arxiv.org/abs/2611.21104">arXiv</a><a href="https://arxiv.org/pdf/2611.21104">PDF</a><!-- TODO: add Code and Dataset links once released --></p>
+<p class="lead">GRAZE generates hand-object grasp motion for unseen objects from recorded human gaze, without object names or text prompts.</p>
+<!-- TODO: add a teaser figure with descriptive alt text -->
+<h2>Method and data</h2>
+<p>GRAZE maps gaze rays to cues on the object geometry (GeoGaze) and conditions a diffusion Transformer on those cues. The paper also introduces HOT3D-Grasp, a grasp-centred benchmark with object-disjoint folds built on HOT3D recordings.</p>
+<h2>Main results</h2>
+<ul>
+<li>On unseen objects in HOT3D-Grasp, GRAZE reaches 66.3% grasp success, against 46.6% for the strongest text-conditioned baseline.</li>
+<li>On unseen objects in HOT3D-Grasp, GRAZE grasps the target part in 49.3% of cases, against 43.6% for the strongest text-conditioned baseline.</li>
+<li>Without fine-tuning, GRAZE reaches 45.3% on GazeHOI, against 33.8% for the baseline.</li>
+<li>When the gaze is rotated around the object, the approach direction of GRAZE follows it in 59.1% of cases, against 20.5% for a text model retrained with clock-direction words.</li>
+<li>On the same backbone, text prompts name object parts more accurately than gaze does; gaze adds information about the approach side.</li>
+</ul>
+<h2>When to use it</h2>
+<p>Use GRAZE as a baseline for gaze-conditioned grasp generation, and HOT3D-Grasp to test grasp synthesis on unseen objects.</p>
+<h2>Citation</h2>
+<pre>@article{lee2026graze,
+  title   = {GRAZE: Text-Free Grasp Synthesis for Unseen Objects from Human Gaze},
+  author  = {Lee, Jeongho and Kim, Boeun and Chang, Hyung Jin and Cho, Jungchan and Choi, Sang-Il},
+  journal = {arXiv preprint arXiv:2611.21104},
+  year    = {2026}
+}</pre>
+</body>
+</html>
