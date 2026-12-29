@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nunchi: Ears Help Eyes in Multi-Party Conversations</title>
+<meta name="description" content="Nunchi identifies whom a person is looking at in a multi-party conversation by weighing gaze geometry against who is speaking and what is said.">
+<link rel="canonical" href="https://cvlab-uob.github.io/nunchi/">
+<meta name="citation_title" content="Nunchi: Ears Help Eyes in Multi-Party Conversations">
+<meta name="citation_author" content="Park, JunYeong">
+<meta name="citation_author" content="Wang, Shijing">
+<meta name="citation_author" content="Park, Seonwook">
+<meta name="citation_author" content="Stengel, Michael">
+<meta name="citation_author" content="De Mello, Shalini">
+<meta name="citation_author" content="Choi, Sang-Il">
+<meta name="citation_author" content="Chang, Hyung Jin">
+<meta name="citation_publication_date" content="2026/11/18">
+<meta name="citation_arxiv_id" content="2611.23115">
+<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2611.23115">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nunchi: Ears Help Eyes in Multi-Party Conversations">
+<meta property="og:description" content="Nunchi identifies whom a person is looking at in a multi-party conversation by weighing gaze geometry against who is speaking and what is said.">
+<meta property="og:url" content="https://cvlab-uob.github.io/nunchi/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "headline": "Nunchi: Ears Help Eyes in Multi-Party Conversations",
+ "name": "Nunchi: Ears Help Eyes in Multi-Party Conversations",
+ "abstract": "Nunchi identifies whom a person is looking at in a multi-party conversation by weighing gaze geometry against who is speaking and what is said. Nunchi builds a text prompt from the transcript and the outputs of gaze and speaker models, links each cue to a candidate person through shared labels, and lets a vision-language model choose the attended person. The paper also introduces SORBET, a benchmark with synchronised speech, transcripts and attended-person labels.",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "JunYeong Park"
+  },
+  {
+   "@type": "Person",
+   "name": "Shijing Wang"
+  },
+  {
+   "@type": "Person",
+   "name": "Seonwook Park"
+  },
+  {
+   "@type": "Person",
+   "name": "Michael Stengel"
+  },
+  {
+   "@type": "Person",
+   "name": "Shalini De Mello"
+  },
+  {
+   "@type": "Person",
+   "name": "Sang-Il Choi"
+  },
+  {
+   "@type": "Person",
+   "name": "Hyung Jin Chang",
+   "sameAs": "https://orcid.org/0000-0001-7495-9677"
+  }
+ ],
+ "datePublished": "2026-11-18",
+ "keywords": [
+  "gaze following",
+  "social gaze",
+  "multi-party conversation",
+  "audio-visual",
+  "vision-language models"
+ ],
+ "url": "https://cvlab-uob.github.io/nunchi/",
+ "sameAs": [
+  "https://arxiv.org/abs/2611.23115",
+  "https://doi.org/10.48550/arXiv.2611.23115"
+ ]
+}
+</script>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;color:#1c2430;background:#fff;max-width:46rem;margin:0 auto;padding:3rem 1.25rem}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 .75rem} h2{font-size:1.2rem;margin:2.25rem 0 .5rem}
+a{color:#0b5a8a} .links a{margin-right:1.25rem} .lead{font-size:1.15rem}
+pre{background:#f3f5f8;padding:1rem;overflow-x:auto;font-size:.85rem} li{margin:.4rem 0}
+</style>
+</head>
+<body>
+<h1>Nunchi: Ears Help Eyes in Multi-Party Conversations</h1>
+<p>JunYeong Park, Shijing Wang, Seonwook Park, Michael Stengel, Shalini De Mello, Sang-Il Choi, Hyung Jin Chang</p>
+<p class="links"><a href="https://arxiv.org/abs/2611.23115">arXiv</a><a href="https://arxiv.org/pdf/2611.23115">PDF</a><!-- TODO: add Code and Dataset links once released --></p>
+<p class="lead">Nunchi identifies whom a person is looking at in a multi-party conversation by weighing gaze geometry against who is speaking and what is said.</p>
+<!-- TODO: add a teaser figure with descriptive alt text -->
+<h2>Method and data</h2>
+<p>Nunchi builds a text prompt from the transcript and the outputs of gaze and speaker models, links each cue to a candidate person through shared labels, and lets a vision-language model choose the attended person. The paper also introduces SORBET, a benchmark with synchronised speech, transcripts and attended-person labels.</p>
+<h2>Main results</h2>
+<ul>
+<li>SORBET contains 3,340 samples from 1,578 clips.</li>
+<li>Nunchi reaches 86.7% on SORBET, 4.8 percentage points above the strongest existing method.</li>
+<li>With five or more candidates, Nunchi is 8.0 points above the best baseline on SORBET.</li>
+<li>The gain from conversational cues holds across three VLMs, with automatic transcripts, and on two existing datasets.</li>
+<li>On SORBET, conversational cues help, but additional visual cues do not.</li>
+</ul>
+<h2>When to use it</h2>
+<p>Use SORBET to evaluate attended-person identification when speech and transcripts are available.</p>
+<h2>Citation</h2>
+<pre>@article{park2026nunchi,
+  title   = {Nunchi: Ears Help Eyes in Multi-Party Conversations},
+  author  = {Park, JunYeong and Wang, Shijing and Park, Seonwook and Stengel, Michael and De Mello, Shalini and Choi, Sang-Il and Chang, Hyung Jin},
+  journal = {arXiv preprint arXiv:2611.23115},
+  year    = {2026}
+}</pre>
+</body>
+</html>
